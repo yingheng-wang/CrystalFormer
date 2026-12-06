@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: Please cite the accompanying paper if you use this code.
+title: 'CrystalFormer: Conformal Crystal Graph Transformer with Robust Encoding of Periodic Invariance'
+type: software
+repository-code: 'https://github.com/yingheng-wang/CrystalFormer'
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Yingheng
+  - family-names: Kong
+    given-names: Shufeng
+  - family-names: Gregoire
+    given-names: John M.
+  - family-names: Gomes
+    given-names: Carla P.
+preferred-citation:
+  type: conference-paper
+  title: 'Conformal Crystal Graph Transformer with Robust Encoding of Periodic Invariance'
+  authors:
+    - family-names: Wang
+      given-names: Yingheng
+    - family-names: Kong
+      given-names: Shufeng
+    - family-names: Gregoire
+      given-names: John M.
+    - family-names: Gomes
+      given-names: Carla P.
+  collection-title: 'Proceedings of the AAAI Conference on Artificial Intelligence'
+  conference:
+    name: 'AAAI Conference on Artificial Intelligence'
+  volume: 38
+  issue: 1
+  start: 283
+  end: 291
+  year: 2024
+  doi: '10.1609/aaai.v38i1.27781'
+  url: 'https://doi.org/10.1609/aaai.v38i1.27781'

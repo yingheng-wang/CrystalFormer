@@ -1,0 +1,9 @@
+# Core runtime dependencies (Python 3.10+, PyTorch 2.2+)
+torch>=2.2.0
+numpy>=1.24.0
+pymatgen>=2023.8.10
+# Optional: fast scatter kernels (falls back to pure PyTorch scatter_add if absent)
+# torch-scatter
+# Optional: JARVIS-DFT data preparation (scripts/prep_jarvis.py)
+# jarvis-tools
+# joblib

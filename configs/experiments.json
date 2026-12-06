@@ -1,0 +1,47 @@
+{
+  "main_s": [
+    {"name": "eform_cfS_s42",  "preset": "jarvis_eform", "variant": "S", "seed": 42,  "extra_args": []},
+    {"name": "eform_cfS_s7",   "preset": "jarvis_eform", "variant": "S", "seed": 7,   "extra_args": []},
+    {"name": "eform_cfS_s123", "preset": "jarvis_eform", "variant": "S", "seed": 123, "extra_args": []},
+    {"name": "tote_cfS_s42",   "preset": "jarvis_tote",  "variant": "S", "seed": 42,  "extra_args": []},
+    {"name": "tote_cfS_s7",    "preset": "jarvis_tote",  "variant": "S", "seed": 7,   "extra_args": []},
+    {"name": "tote_cfS_s123",  "preset": "jarvis_tote",  "variant": "S", "seed": 123, "extra_args": []},
+    {"name": "optb_cfS_s42",   "preset": "jarvis_optb",  "variant": "S", "seed": 42,  "extra_args": []},
+    {"name": "optb_cfS_s7",    "preset": "jarvis_optb",  "variant": "S", "seed": 7,   "extra_args": []},
+    {"name": "optb_cfS_s123",  "preset": "jarvis_optb",  "variant": "S", "seed": 123, "extra_args": []},
+    {"name": "mbj_cfS_s42",    "preset": "jarvis_mbj",   "variant": "S", "seed": 42,  "extra_args": []},
+    {"name": "mbj_cfS_s7",     "preset": "jarvis_mbj",   "variant": "S", "seed": 7,   "extra_args": []},
+    {"name": "mbj_cfS_s123",   "preset": "jarvis_mbj",   "variant": "S", "seed": 123, "extra_args": []},
+    {"name": "ehull_cfS_s42",  "preset": "jarvis_ehull", "variant": "S", "seed": 42,  "extra_args": []},
+    {"name": "ehull_cfS_s7",   "preset": "jarvis_ehull", "variant": "S", "seed": 7,   "extra_args": []},
+    {"name": "ehull_cfS_s123", "preset": "jarvis_ehull", "variant": "S", "seed": 123, "extra_args": []}
+  ],
+  "main_l": [
+    {"name": "eform_cfL_s42",  "preset": "jarvis_eform", "variant": "L", "seed": 42,  "extra_args": []},
+    {"name": "eform_cfL_s7",   "preset": "jarvis_eform", "variant": "L", "seed": 7,   "extra_args": []},
+    {"name": "eform_cfL_s123", "preset": "jarvis_eform", "variant": "L", "seed": 123, "extra_args": []},
+    {"name": "tote_cfL_s42",   "preset": "jarvis_tote",  "variant": "L", "seed": 42,  "extra_args": []},
+    {"name": "tote_cfL_s7",    "preset": "jarvis_tote",  "variant": "L", "seed": 7,   "extra_args": []},
+    {"name": "tote_cfL_s123",  "preset": "jarvis_tote",  "variant": "L", "seed": 123, "extra_args": []},
+    {"name": "optb_cfL_s42",   "preset": "jarvis_optb",  "variant": "L", "seed": 42,  "extra_args": []},
+    {"name": "optb_cfL_s7",    "preset": "jarvis_optb",  "variant": "L", "seed": 7,   "extra_args": []},
+    {"name": "optb_cfL_s123",  "preset": "jarvis_optb",  "variant": "L", "seed": 123, "extra_args": []},
+    {"name": "mbj_cfL_s42",    "preset": "jarvis_mbj",   "variant": "L", "seed": 42,  "extra_args": []},
+    {"name": "mbj_cfL_s7",     "preset": "jarvis_mbj",   "variant": "L", "seed": 7,   "extra_args": []},
+    {"name": "mbj_cfL_s123",   "preset": "jarvis_mbj",   "variant": "L", "seed": 123, "extra_args": []},
+    {"name": "ehull_cfL_s42",  "preset": "jarvis_ehull", "variant": "L", "seed": 42,  "extra_args": []},
+    {"name": "ehull_cfL_s7",   "preset": "jarvis_ehull", "variant": "L", "seed": 7,   "extra_args": []},
+    {"name": "ehull_cfL_s123", "preset": "jarvis_ehull", "variant": "L", "seed": 123, "extra_args": []}
+  ],
+  "ablations": [
+    {"name": "eform_abl_linear_sum_s42", "preset": "jarvis_eform", "variant": "S", "seed": 42, "extra_args": ["--legacy_skip", "--legacy_pot_aggr"]},
+    {"name": "eform_abl_idskip_only_s42", "preset": "jarvis_eform", "variant": "S", "seed": 42, "extra_args": ["--legacy_pot_aggr"]},
+    {"name": "eform_abl_potmean_only_s42", "preset": "jarvis_eform", "variant": "S", "seed": 42, "extra_args": ["--legacy_skip"]},
+    {"name": "eform_abl_no_pot_s42", "preset": "jarvis_eform", "variant": "S", "seed": 42, "extra_args": ["--no_potential"]},
+    {"name": "eform_abl_no_line_s42", "preset": "jarvis_eform", "variant": "S", "seed": 42, "extra_args": ["--line_layers", "0", "--atom_layers", "8", "--node_features", "92"]},
+    {"name": "ehull_abl_linear_sum_s42", "preset": "jarvis_ehull", "variant": "S", "seed": 42, "extra_args": ["--legacy_skip", "--legacy_pot_aggr"]},
+    {"name": "ehull_abl_idskip_only_s42", "preset": "jarvis_ehull", "variant": "S", "seed": 42, "extra_args": ["--legacy_pot_aggr"]},
+    {"name": "ehull_abl_potmean_only_s42", "preset": "jarvis_ehull", "variant": "S", "seed": 42, "extra_args": ["--legacy_skip"]},
+    {"name": "ehull_abl_no_pot_s42", "preset": "jarvis_ehull", "variant": "S", "seed": 42, "extra_args": ["--no_potential"]}
+  ]
+}

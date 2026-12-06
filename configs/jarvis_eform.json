@@ -1,0 +1,16 @@
+{
+  "target": "formation_energy_peratom",
+  "n_train": 44578,
+  "n_val": 5572,
+  "n_test": 5572,
+  "split_seed": 42,
+  "epochs": 300,
+  "batch_size": 64,
+  "lr": 0.001,
+  "pct_start": 0.3,
+  "weight_decay": 1e-5,
+  "pot_weight_decay": 1e-4,
+  "grad_clip": 1.0,
+  "dirichlet_weight": 0.1,
+  "ema": 0.0
+}

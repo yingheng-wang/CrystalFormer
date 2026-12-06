@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.DS_Store
+/data/
+/runs/
+/logs/
+/checkpoints/
+*.pt
+*.pth
+*.pkl
+*.npz
+*.npy
+*.log
