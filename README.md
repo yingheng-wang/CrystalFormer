@@ -1,5 +1,5 @@
 # [CrystalFormer: Conformal Crystal Graph Transformer with Robust Encoding of Periodic Invariance](https://doi.org/10.1609/aaai.v38i1.27781)
-By [Yingheng Wang](https://yingheng-wang.com/), Shufeng Kong, John M. Gregoire, [Carla P. Gomes](https://www.cs.cornell.edu/gomes/)
+By [Yingheng Wang](https://yingheng-wang.com/), Shufeng Kong, John M. Gregoire, Carla P. Gomes
 
 [![AAAI 2024](https://img.shields.io/badge/AAAI-2024-4b44ce.svg)](https://doi.org/10.1609/aaai.v38i1.27781)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
